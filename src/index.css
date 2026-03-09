@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap");
+
+:root {
+  /* Primary colors */
+  --primary: #f5f6fc;
+  --primary-light: #818cf8;
+
+  /* Background */
+  --bg: #f5f6fc;
+
+  /* Text */
+  --text: #161718;
+
+  /* btn */
+  --btn: #03fd98;
+  --btn-h: #8cffd1;
+}
+
+.dark {
+  /* Primary colors */
+  --primary: #8b5cf6;
+  --primary-light: #a78bfa;
+
+  /* Background */
+  --bg: #020029;
+
+  /* Text */
+  --text: #f9fafb;
+
+  /* Card */
+  --card: #1e293b;
+}
+
+body {
+  font-family: "Anton", sans-serif;
+  background-color: var(--bg);
+}
