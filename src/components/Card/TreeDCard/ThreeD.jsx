@@ -71,17 +71,18 @@ export default function ThreeDCard({ dark = false }) {
   ];
 
   return (
-    <div className="cards relative w-full flex justify-center gap-16 py-16 bg-[var(--bg)]">
+    <div className="cards relative w-full flex flex-col items-center lg:flex-row justify-center gap-16 py-16 bg-[var(--bg)]">
       {cardsData.map((card, i) => (
         <div
           key={i}
           ref={(el) => (cardRefs.current[i] = el)}
           onMouseMove={(e) => handleMouseMove(i, e)}
           onMouseLeave={() => handleMouseLeave(i)}
-          className={`tilt-card w-80 h-96 rounded-2xl shadow-2xl relative cursor-pointer transition-all duration-300 ease-out hover:scale-105 ${dark
+          className={`tilt-card w-80 h-96 rounded-2xl shadow-2xl relative cursor-pointer transition-all duration-300 ease-out hover:scale-105 ${
+            dark
               ? "bg-gradient-to-br from-purple-700 to-pink-500"
               : "bg-gradient-to-br from-[#03fd98] to-[#8cffd1]"
-            }`}
+          }`}
         >
           <div
             ref={(el) => (glowRefs.current[i] = el)}
@@ -104,8 +105,9 @@ export default function ThreeDCard({ dark = false }) {
               </p>
             </div>
             <button
-              className={`w-full py-2 rounded-lg font-semibold transform transition hover:scale-105 active:scale-95 ${dark ? "bg-white text-purple-700" : "bg-[#03fd98] text-black"
-                }`}
+              className={`w-full py-2 rounded-lg font-semibold transform transition hover:scale-105 active:scale-95 ${
+                dark ? "bg-white text-purple-700" : "bg-[#03fd98] text-black"
+              }`}
             >
               {t("stats.button")}
             </button>

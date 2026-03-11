@@ -7,7 +7,8 @@
 
 .columns {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(1, 1fr);
+    /* mobile */
     gap: 30px;
     height: 1000px;
     overflow: hidden;
@@ -61,5 +62,51 @@
 
     100% {
         transform: translateY(0);
+    }
+}
+
+/* tablet */
+@media (min-width: 640px) {
+    .columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* laptop */
+@media (min-width: 1024px) {
+    .columns {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* desktop */
+@media (min-width: 1280px) {
+    .columns {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width:640px) {
+
+    .column:nth-child(2),
+    .column:nth-child(3),
+    .column:nth-child(4) {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 640px) and (max-width: 1024px) {
+
+    .column:nth-child(3),
+    .column:nth-child(4) {
+        display: none;
+    }
+}
+
+@media screen and (min-width:1024px) and (max-width: 1280px) {
+
+
+    .column:nth-child(4) {
+        display: none;
     }
 }

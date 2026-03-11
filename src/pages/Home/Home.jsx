@@ -9,6 +9,7 @@ import WaveSection from "../../components/ScrollIamges/WaveSection";
 import Swiperr from "../../components/swiper/swiper";
 import { initSmoothScroll } from "../../components/ScrollIamges/smoothScroll";
 import { useTranslation } from "react-i18next";
+import Faq from "./Faq";
 
 function Home() {
   const { t } = useTranslation();
@@ -37,6 +38,7 @@ function Home() {
       <WaveSection />
       <GhoulCards />
       <Testimonials />
+      <Faq />
       <Footer />
     </>
   );

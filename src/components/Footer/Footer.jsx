@@ -12,7 +12,7 @@ import { useTranslation } from "react-i18next";
 export default function Footer() {
   const { t } = useTranslation();
   return (
-    <div className="bg-[var(--bg)] pt-24">
+    <div className="bg-[var(--bg)] pt-">
       <footer className="relative bg-neutral-900 w-full   text-white pt-12 px-6 md:px-12 lg:px-24 rounded-t-3xl overflow-hidden">
         {/* grid */}
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12">

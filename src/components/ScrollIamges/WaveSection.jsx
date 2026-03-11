@@ -2,7 +2,14 @@ import { useEffect, useRef } from "react";
 import { DualWaveAnimation } from "./DualWaveAnimation";
 import { preloadImages } from "./preloadImages";
 import "./Scroll.css";
-
+import Scroll1 from "../../assets/images/pexels-pixabay-356043.jpg";
+import Scroll2 from "../../assets/images/pexels-tranmautritam-326514.jpg";
+import Scroll3 from "../../assets/images/pexels-pixabay-267507.jpg";
+import Scroll4 from "../../assets/images/pexels-pixabay-265087.jpg";
+import Scroll5 from "../../assets/images/pexels-goumbik-574080.jpg";
+import Scroll6 from "../../assets/images/pexels-hiteshchoudhary-693859.jpg";
+import Scroll7 from "../../assets/images/pexels-markusspiske-177598.jpg";
+import Scroll8 from "../../assets/images/pexels-pixabay-207580.jpg";
 export default function WaveSection() {
   const wrapperRef = useRef(null);
 
@@ -18,6 +25,17 @@ export default function WaveSection() {
       if (animation) animation.destroy();
     };
   }, []);
+
+  const images = [
+    Scroll1,
+    Scroll2,
+    Scroll3,
+    Scroll4,
+    Scroll5,
+    Scroll6,
+    Scroll7,
+    Scroll8,
+  ];
 
   const leftItems = [
     "Frontend Architecture",
@@ -69,7 +87,7 @@ export default function WaveSection() {
           <h2
             key={i}
             className="animated-text"
-            data-image={`https://picsum.photos/600/700?random=${i}`}
+            data-image={images[i % images.length]}
           >
             {item}
           </h2>
@@ -81,19 +99,15 @@ export default function WaveSection() {
           <h2
             key={i}
             className="animated-text"
-            data-image={`https://picsum.photos/600/700?random=${i + 30}`}
+            data-image={images[(i + 4) % images.length]}
           >
             {item}
           </h2>
         ))}
       </div>
 
-      <div className="image-thumbnail-wrapper">
-        <img
-          className="image-thumbnail"
-          src="https://picsum.photos/600/700?random=1"
-          alt=""
-        />
+      <div className="image-thumbnail-wrapper my-35">
+        <img className="image-thumbnail" src={images[0]} alt="" />
       </div>
     </section>
   );

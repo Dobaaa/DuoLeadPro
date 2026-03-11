@@ -27,7 +27,9 @@
   --bg: #020029;
 
   /* Text */
-  --text: #f9fafb;
+  --text: white;
+  --btn: #8b5cf6;
+  --btn-h: #a78bfa;
 
   /* Card */
   --card: #1e293b;
