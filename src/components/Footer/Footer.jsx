@@ -26,23 +26,23 @@ export default function Footer() {
 
             {/* social icons */}
             <div className="flex gap-6 text-neutral-400 text-lg">
-              <a href="#" className="hover:text-[#03fd98] transition">
+              <a href="#" className="hover:text-[var(--btn)] transition">
                 <FontAwesomeIcon icon={faTwitter} />
               </a>
 
-              <a href="#" className="hover:text-[#03fd98] transition">
+              <a href="#" className="hover:text-[var(--btn)] transition">
                 <FontAwesomeIcon icon={faGithub} />
               </a>
 
-              <a href="#" className="hover:text-[#03fd98] transition">
+              <a href="#" className="hover:text-[var(--btn)] transition">
                 <FontAwesomeIcon icon={faLinkedin} />
               </a>
 
-              <a href="#" className="hover:text-[#03fd98] transition">
+              <a href="#" className="hover:text-[var(--btn)] transition">
                 <FontAwesomeIcon icon={faYoutube} />
               </a>
 
-              <a href="#" className="hover:text-[#03fd98] transition">
+              <a href="#" className="hover:text-[var(--btn)] transition">
                 <FontAwesomeIcon icon={faInstagram} />
               </a>
             </div>
@@ -58,19 +58,19 @@ export default function Footer() {
 
               <ul className="space-y-3 text-sm text-neutral-400">
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.components")}
                   </a>
                 </li>
 
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.templates")}
                   </a>
                 </li>
 
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.icons")}
                   </a>
                 </li>
@@ -85,25 +85,25 @@ export default function Footer() {
 
               <ul className="space-y-3 text-sm text-neutral-400">
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.documentation")}
                   </a>
                 </li>
 
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.templates")}
                   </a>
                 </li>
 
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.components")}
                   </a>
                 </li>
 
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.blog")}
                   </a>
                 </li>
@@ -118,35 +118,35 @@ export default function Footer() {
 
               <ul className="space-y-3 text-sm text-neutral-400">
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.about")}
                   </a>
                 </li>
 
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.vision")}
                   </a>
                 </li>
 
                 <li className="flex items-center gap-2">
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.careers")}
                   </a>
 
-                  <span className="text-[10px] px-2 py-[2px] rounded-full bg-green-900 text-green-300 border border-green-400">
+                  <span className="text-[10px] px-2 py-[2px] rounded-full bg-[var(--btn)] text-green-300 border border-green-400">
                     {t("footer.hiring")}
                   </span>
                 </li>
 
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.privacy")}
                   </a>
                 </li>
 
                 <li>
-                  <a href="#" className="hover:text-[#03fd98] transition">
+                  <a href="#" className="hover:text-[var(--btn)] transition">
                     {t("footer.contact")}
                   </a>
                 </li>
@@ -166,7 +166,7 @@ export default function Footer() {
           <div
             className="absolute inset-x-0 bottom-0 mx-auto 
             w-full max-w-3xl h-64 
-            bg-[#03fd98] opacity-50 
+            bg-[var(--btn)] opacity-50 
             rounded-full blur-[140px] 
             pointer-events-none"
           />

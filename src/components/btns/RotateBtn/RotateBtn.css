@@ -2,7 +2,7 @@
     position: relative;
     width: 200px;
     height: 45px;
-    background: #03fd98;
+    background: var(--btn);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -22,10 +22,7 @@
     position: absolute;
     inset: -3px;
     border-radius: 10px;
-    background: linear-gradient(-45deg,
-            #03fd98,
-            #8cffd1,
-            #03fd98);
+    background: var(--btn-h);
     z-index: -1;
 }
 

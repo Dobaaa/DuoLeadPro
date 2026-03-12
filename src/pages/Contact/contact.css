@@ -1,15 +1,28 @@
-.glass {
-    margin-top: 500px;
-    background: rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+.contact-section {
+    background: var(--bg);
+    padding: 200px 20px 200px;
+    position: relative;
+    min-height: 150vh;
+    /* THIS creates the overlap */
 }
 
-.gradient-text {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+form input,
+textarea {
+    color: var(--btn);
+}
+
+.glass {
+    background: rgba(17, 24, 39, 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    position: relative;
+    margin-top: 200px;
+}
+
+.info-card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    color: var(--btn);
 }
 
 .shadow-glow {
@@ -17,7 +30,9 @@
 }
 
 .btn-premium {
+    background-color: var(--btn);
     transition: all 0.3s ease;
+    cursor: pointer;
 }
 
 .btn-premium:hover {
@@ -26,7 +41,7 @@
 
 input:focus,
 textarea:focus {
-    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 0 0 2px var(--btn);
 }
 
 .reveal {
@@ -38,4 +53,16 @@ textarea:focus {
 .reveal.active {
     opacity: 1;
     transform: translateY(0);
+}
+
+.map {
+    position: relative;
+    z-index: 1;
+    /* غيّر من -z-50 */
+
+    filter: grayscale(1) brightness(0.6);
+}
+
+iframe {
+    pointer-events: none;
 }

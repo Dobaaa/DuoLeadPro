@@ -3,7 +3,6 @@ import { Autoplay } from "swiper/modules";
 import Video1 from "../../assets/videos/6331338-hd_1080_1920_30fps.mp4";
 import Video2 from "../../assets/videos/6931255-uhd_2160_3840_25fps.mp4";
 import Video3 from "../../assets/videos/uhd_60fps.mp4";
-import Video4 from "../../assets/videos/3626151-uhd_2160_4096_25fps.mp4";
 import Video5 from "../../assets/videos/12896413-uhd_2160_3840_24fps.mp4";
 import Video6 from "../../assets/videos/5495890-hd_1080_1920_30fps.mp4";
 import Video7 from "../../assets/videos/12893579-uhd_2160_3840_24fps.mp4";

@@ -5,14 +5,18 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-function Navbar() {
+function Navbar({ dark, setDark }) {
   const { t, i18n } = useTranslation();
-  const [dark, setDark] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
   const logoRef = useRef(null);
   const logoRef2 = useRef(null);
   const navRef = useRef(null);
+  // Toggle HTML dark class for Tailwind
+  useRef(() => {
+    document.documentElement.classList.toggle("dark", dark);
+  }, [dark]);
 
+  // Toggle HTML dark class
   useEffect(() => {
     if (dark) {
       document.documentElement.classList.add("dark");
@@ -21,28 +25,29 @@ function Navbar() {
     }
   }, [dark]);
 
+  // GSAP animations
   useEffect(() => {
-    gsap.to([logoRef.current, logoRef2.current], {
-      fontSize: "40px", // هيصغر للنص 50% من حجمه الأصلي
-      scrollTrigger: {
-        trigger: document.body,
-        start: "top top",
-        end: "+=1500",
-        scrub: true, // يخلي الحركة متزامنة مع السكرول
-      },
-    });
+    if (logoRef.current && logoRef2.current && navRef.current) {
+      gsap.to([logoRef.current, logoRef2.current], {
+        fontSize: "40px",
+        scrollTrigger: {
+          trigger: document.body,
+          start: "top top",
+          end: "+=1500",
+          scrub: true,
+        },
+      });
 
-    // Navbar shadow
-    gsap.to(navRef.current, {
-      boxShadow: "rgba(100, 100, 111, 0.2) 0px 7px 29px 0px",
-      scrollTrigger: {
-        trigger: navRef.current,
-        start: "top top",
-        end: "bottom top",
-
-        scrub: true,
-      },
-    });
+      gsap.to(navRef.current, {
+        boxShadow: "rgba(100, 100, 111, 0.2) 0px 7px 29px 0px",
+        scrollTrigger: {
+          trigger: navRef.current,
+          start: "top top",
+          end: "bottom top",
+          scrub: true,
+        },
+      });
+    }
   }, []);
 
   const toggleLanguage = () => {

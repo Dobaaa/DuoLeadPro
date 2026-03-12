@@ -37,9 +37,11 @@ export default function ThreeDCard({ dark = false }) {
 
     // Glow effect
     glow.style.opacity = "1";
-    glow.style.backgroundImage = dark
-      ? `radial-gradient(circle at ${x}px ${y}px, #ffffff44, #0000000f)`
-      : `radial-gradient(circle at ${x}px ${y}px, #03fd9844, #8cffd10f)`;
+    glow.style.setProperty("--x", `${x}px`);
+    glow.style.setProperty("--y", `${y}px`);
+    glow.className = dark
+      ? "glow glow-dark opacity-100"
+      : "glow glow-light opacity-100";
   };
 
   const handleMouseLeave = (index) => {
@@ -53,11 +55,7 @@ export default function ThreeDCard({ dark = false }) {
   };
 
   const cardsData = [
-    {
-      icon: faGlobe,
-      title: t("stats.firstValue"),
-      desc: t("stats.firstDesc"),
-    },
+    { icon: faGlobe, title: t("stats.firstValue"), desc: t("stats.firstDesc") },
     {
       icon: faUsers,
       title: t("stats.secondTitle"),
@@ -81,14 +79,18 @@ export default function ThreeDCard({ dark = false }) {
           className={`tilt-card w-80 h-96 rounded-2xl shadow-2xl relative cursor-pointer transition-all duration-300 ease-out hover:scale-105 ${
             dark
               ? "bg-gradient-to-br from-purple-700 to-pink-500"
-              : "bg-gradient-to-br from-[#03fd98] to-[#8cffd1]"
+              : "bg-gradient-to-br from-green-400 to-green-200"
           }`}
         >
+          {/* Glow layer */}
           <div
             ref={(el) => (glowRefs.current[i] = el)}
-            className="glow opacity-0 absolute inset-0 rounded-2xl transition-opacity duration-300"
+            className={`glow opacity-0 absolute inset-0 rounded-2xl transition-opacity duration-300 ${
+              dark ? "glow-dark" : "glow-light"
+            }`}
           ></div>
 
+          {/* Content */}
           <div
             ref={(el) => (contentRefs.current[i] = el)}
             className="tilt-card-content p-6 flex flex-col h-full justify-between relative z-10 transition-transform duration-300"
@@ -106,7 +108,7 @@ export default function ThreeDCard({ dark = false }) {
             </div>
             <button
               className={`w-full py-2 rounded-lg font-semibold transform transition hover:scale-105 active:scale-95 ${
-                dark ? "bg-white text-purple-700" : "bg-[#03fd98] text-black"
+                dark ? "bg-white text-purple-700" : "bg-green-400 text-black"
               }`}
             >
               {t("stats.button")}

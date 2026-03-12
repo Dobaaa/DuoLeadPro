@@ -160,11 +160,10 @@ export default function Cards3D() {
       <div className="mt-[200px] max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 p-6 md:p-16 bg-[var(--bg)]">
         {" "}
         <h3
-          className="text-4xl font-bold col-span-1 md:col-span-2 lg:col-span-3 text-center"
+          className="text-4xl text-[var(--btn)] font-bold col-span-1 md:col-span-2 lg:col-span-3 text-center"
           style={{
             fontFamily: "monospace",
             letterSpacing: "4px",
-            color: "#00ff66",
           }}
         >
           <span ref={textRef}></span>

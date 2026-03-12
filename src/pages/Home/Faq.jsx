@@ -6,7 +6,7 @@ export default function Faq() {
           <p className="mt-4 text-sm leading-7 text-gray-500 font-regular">
             F.A.Q
           </p>
-          <h3 className="text-3xl sm:text-4xl leading-normal font-extrabold tracking-tight text-gray-900">
+          <h3 className="text-3xl sm:text-4xl leading-normal font-extrabold tracking-tight text-[var(--text)]">
             Frequently Asked{" "}
             <span className="text-[var(--btn)]">Questions</span>
           </h3>

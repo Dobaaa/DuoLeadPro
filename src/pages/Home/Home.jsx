@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import RotateBtn from "../../components/btns/RotateBtn/RotateBtn";
 import GhoulCards from "../../components/Card/ProjectCard/GhoulCards";
 import Testimonials from "../../components/Card/ReviewCard/Testimonials";
@@ -12,13 +12,15 @@ import { useTranslation } from "react-i18next";
 import Faq from "./Faq";
 
 function Home() {
+  const [dark, setDark] = useState(false);
+
   const { t } = useTranslation();
   useEffect(() => {
     initSmoothScroll();
   }, []);
   return (
     <>
-      <Navbar />
+      <Navbar dark={dark} setDark={setDark} />
       <div className="Landing flex items-center  justify-center text-[var(--text)] h-[100vh] bg-[var(--bg)]   ">
         <div className="container  lg:mt-0 text-center flex flex-col justify-center items-center py-7 px-7 - ">
           <h1 className="font-bold text-[30px] md:text-[65px] leading-[110%]">
@@ -34,7 +36,7 @@ function Home() {
         </div>
       </div>
       <Swiperr />
-      <ThreeDCard />
+      <ThreeDCard dark={dark} />
       <WaveSection />
       <GhoulCards />
       <Testimonials />
